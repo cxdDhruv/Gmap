@@ -1,0 +1,13 @@
+{
+  "name": "maps-extractor",
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm install && cd client && npm install",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^21.0.0"
+  }
+}
